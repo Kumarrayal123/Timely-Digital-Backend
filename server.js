@@ -12,6 +12,7 @@ import bookingRoutes from './routes/bookingRoutes.js';
 import { initAdminUser } from './controllers/authController.js';
 import { initDefaultBlogs } from './controllers/blogController.js';
 
+
 // Load environment variables
 dotenv.config();
 
